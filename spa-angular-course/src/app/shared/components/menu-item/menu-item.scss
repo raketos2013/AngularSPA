@@ -1,0 +1,10 @@
+.menu-item-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px 16px;
+  border-radius: 0;
+  
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+  }
+}

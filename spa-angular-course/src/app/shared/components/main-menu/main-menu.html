@@ -1,0 +1,10 @@
+<div class="main-menu">
+  <div class="menu-items">
+    <div *ngFor="let item of menuItems">
+      <app-menu-item 
+        [label]="item.label"
+        (onClick)="onMenuItemClick(item)">
+      </app-menu-item>
+    </div>
+  </div>
+</div>
